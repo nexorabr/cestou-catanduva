@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cestou Catanduva · Cestas de presente</title>
+<meta name="description" content="Cestas, caixas de flores, ursos e balões para presentear em Catanduva. Escolha e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400;900&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--azul:#1b2f8f;--noite:#0f1a5a;--verm:#c9241f;--bal:#e2332f;--amar:#f4c20d;--papel:#fbf8f2;--tijolo:#ece6db;--tinta:#15183a;--wa:#1c8a4c}
+*{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Schibsted Grotesk',system-ui,sans-serif;color:var(--tinta);background:var(--papel);font-size:17px;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.disp{font-family:'Londrina Solid',sans-serif;font-weight:900;line-height:.92;letter-spacing:.01em}
+.rot{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;font-weight:700;text-decoration:none;font-size:1.02rem;border:2px solid transparent}
+.btn-am{background:var(--amar);color:var(--noite)}
+.btn-am:hover{background:#ffd43a}
+.btn-ln{border-color:#fff;color:#fff}
+.btn-az{background:var(--azul);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+/* topo */
+header.topo{background:var(--noite);color:#fff;position:relative}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-family:'Londrina Solid';font-weight:900;font-size:1.7rem;text-decoration:none;color:#fff}
+.logo b{color:var(--amar)}
+.nav a.btn{min-height:44px;padding:0 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .foto{order:-1;margin:0 -20px;position:relative}
+.hero .foto img{width:100%;aspect-ratio:1/.9;object-fit:cover}
+.hero .txt{padding:32px 0 56px}
+.hero .rot{color:var(--amar)}
+h1{font-family:'Londrina Solid';font-weight:900;font-size:clamp(5.4rem,26vw,10rem);line-height:.85;margin:12px 0 16px;display:flex;align-items:flex-end;gap:2px}
+h1 svg{height:.78em;width:auto;margin-bottom:.04em;flex:none}
+.hero p.lead{font-size:1.15rem;max-width:34ch;color:#e6eaff}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.nav-bar{background:var(--amar);color:var(--noite);font-weight:700;text-align:center;padding:14px 20px}
+.nav-bar span{font-family:'Londrina Solid';font-weight:900;font-size:1.5rem;margin-right:6px}
+/* vitrine */
+#vitrine{background:var(--tijolo);background-image:linear-gradient(rgba(255,255,255,.55) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.55) 2px,transparent 2px);background-size:120px 44px,120px 44px}
+.cab{max-width:30rem;margin-bottom:40px}
+.cab h2,.cab .t{font-family:'Londrina Solid';font-weight:900;font-size:clamp(2.8rem,10vw,4.6rem);line-height:.92;margin-top:8px;color:var(--noite)}
+.cab p{margin-top:12px}
+.rot.az{color:var(--azul)}
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:56px}
+.item{min-width:0}
+.item .pic{aspect-ratio:4/4.6;border-radius:50% 50% 44% 44%/42% 42% 30% 30%;overflow:hidden;border:6px solid #fff;box-shadow:0 14px 30px -14px rgba(15,26,90,.5);background:#fff}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .fio{display:block;width:2px;height:34px;background:var(--noite);margin:0 auto;opacity:.5}
+.item .cx{background:var(--noite);color:#fff;border-radius:16px;padding:20px 20px 22px;margin-top:-4px;position:relative}
+.item .cx::before{content:"";position:absolute;left:50%;top:-9px;width:16px;height:16px;background:var(--bal);border-radius:50%;transform:translateX(-50%)}
+.item h3{font-family:'Londrina Solid';font-weight:900;font-size:1.9rem;line-height:1;color:var(--amar)}
+.item p{margin:8px 0 16px;color:#e6eaff;font-size:.98rem}
+.item .btn{min-height:48px;width:100%}
+.nm{font-family:'Londrina Solid';font-weight:300;color:#9fb1ff;font-size:1.2rem;display:block;margin-bottom:2px}
+/* mesa */
+#mesa{background:var(--azul);color:#fff;padding:0}
+#mesa .col{display:grid;gap:0}
+#mesa .tx{padding:64px 0}
+#mesa .rot{color:var(--amar)}
+#mesa h2{font-family:'Londrina Solid';font-weight:900;font-size:clamp(2.8rem,10vw,4.6rem);line-height:.92;margin:8px 0 18px}
+#mesa p{max-width:34rem;color:#e6eaff;margin-bottom:12px}
+#mesa .fotos{margin:0 -20px}
+#mesa .fotos img{width:100%;aspect-ratio:16/10;object-fit:cover}
+#mesa .fotos .dois{display:grid;grid-template-columns:1fr 1fr}
+#mesa .fotos .dois img{aspect-ratio:1/1}
+.big{font-size:1.5rem;font-family:'Londrina Solid';font-weight:400;line-height:1.15;max-width:22ch;margin-top:16px;color:#fff}
+.big .k-p{display:inline}
+/* galeria */
+#galeria{background:var(--papel)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal .pic{border-radius:18px;overflow:hidden;aspect-ratio:1/1.1}
+.gal div:nth-child(3n+1) .pic{border-radius:50% 50% 18px 18px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .lg{grid-column:1/-1}
+.gal .lg .pic{aspect-ratio:16/8;border-radius:18px!important}
+/* depoimentos */
+#dep{background:var(--bal);color:#fff;background-image:radial-gradient(rgba(255,255,255,.14) 14px,transparent 15px);background-size:70px 70px}
+#dep .cab .t{color:#fff}
+#dep .rot{color:#fff}
+.deps{display:grid;gap:16px}
+.dp{background:var(--papel);color:var(--tinta);padding:24px;border-radius:20px 20px 20px 4px}
+.dp .st{color:var(--verm);letter-spacing:.2em;font-size:1.1rem}
+.dp p{margin:8px 0 14px;font-size:1.02rem}
+.dp b{font-weight:700;color:var(--noite)}
+.dp small{display:block;color:#4b4f73}
+.nota{margin-top:28px;font-weight:700}
+/* pedido */
+#pedido{background:var(--tijolo)}
+.ped{background:#fff;border-radius:24px;padding:28px 22px;border:3px solid var(--noite);box-shadow:8px 8px 0 var(--amar)}
+.ped fieldset{border:0;display:grid;gap:10px;margin:14px 0 20px;grid-template-columns:minmax(0,1fr)}
+.ped legend{font-weight:700;color:var(--noite)}
+.ped fieldset label{display:flex;align-items:center;padding:10px 16px;border:2px solid #c9cde6;border-radius:14px;font-weight:500}
+.ped label:has(:checked){background:var(--noite);border-color:var(--noite);color:#fff}
+.ped label:has(:focus-visible){outline:3px solid var(--amar);outline-offset:2px}
+.ped input[type=text]{border:2px solid #c9cde6;border-radius:12px;padding:10px 14px;font-family:inherit;margin:6px 0 18px;display:block}
+.ped [data-msg]{background:var(--tijolo);padding:14px 16px;border-radius:12px;margin-bottom:18px;font-size:.98rem}
+.ped .btn{width:100%}
+.ped>label,.ped form>label{font-weight:700;color:var(--noite)}
+/* duvidas */
+#duvidas{background:var(--papel)}
+details{border-bottom:2px solid #d9d4c8}
+summary{font-weight:700;color:var(--noite);padding:10px 0;font-size:1.08rem}
+details p{padding:0 0 18px;max-width:46rem}
+/* horario */
+#local{background:var(--noite);color:#fff}
+#local .rot{color:var(--amar)}
+#local .t{font-family:'Londrina Solid';font-weight:900;font-size:clamp(2.8rem,10vw,4.6rem);line-height:.92;margin:8px 0 24px}
+.hor{display:grid;gap:0;max-width:30rem}
+.hor div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.hor .fe{color:#c3cdff}
+.end{margin-top:30px}
+.end p{margin-bottom:6px}
+.end .bt{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+footer{background:var(--noite);color:#c3cdff;padding:22px 0 100px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.18)}
+/* botao fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+@media(min-width:900px){
+ .fixo{display:none}footer{padding-bottom:22px}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px;align-items:stretch}
+ .hero .foto{order:2;margin:0 calc(50% - 50vw) 0 0;margin-right:calc((100% - 100vw)/2)}
+ .hero .foto img{height:100%;aspect-ratio:auto;position:absolute;inset:0}
+ .hero .txt{padding:72px 40px 80px 0;align-self:center}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px}
+ #mesa .col{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+ #mesa .fotos{margin:0 calc((100% - 100vw)/2) 0 0}
+ #mesa .fotos img{height:100%}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .deps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ped{max-width:640px}
+ .nav-bar{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+<header class="topo">
+ <div class="wrap">
+  <div class="nav"><a class="logo" href="#">Cestou<b>!</b></a><a class="btn btn-am" data-btn href="#pedido" data-botao-topo>Fazer pedido</a></div>
+  <div class="hero">
+   <div class="foto" data-abre="1"><img src="img/topo.jpg" width="1200" height="1115" alt="Caixa em formato de coração com rosas, bombons e urso de pelúcia com gravata"></div>
+   <div class="txt">
+    <p class="rot" data-abre="0">Cestas de presente · Catanduva</p>
+    <h1 aria-label="Cestou!" data-abre="1"><span>Cestou</span><svg viewBox="0 0 60 100" aria-hidden="true"><path d="M12 4h36l-8 58H20z" fill="#f4c20d"/><circle cx="30" cy="84" r="14" fill="#e2332f"/><path d="M30 98q-4 5 0 9" stroke="#e2332f" stroke-width="3" fill="none"/></svg></h1>
+    <p class="lead" data-abre="2">Caixas de flores, ursos, balões e cestas para dar o presente na mosca.</p>
+    <div class="bt" data-abre="3" data-cta-topo><a class="btn btn-am" data-btn href="#vitrine">Ver as cestas</a><a class="btn btn-ln" data-btn href="#pedido">Monte seu pedido</a></div>
+   </div>
+  </div>
+ </div>
+</header>
+<div class="nav-bar"><span>4,9</span> nota de 89 avaliações no Google</div>
+
+<section id="vitrine">
+ <div class="wrap">
+  <div class="cab"><p class="rot az">A vitrine</p><h2 class="t">Escolha o seu presente</h2><p>Seis jeitos de presentear. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p></div>
+  <div class="grade">
+   <article class="item" data-entra="foto"><div class="pic"><img src="img/g-rosas.jpg" width="892" height="1200" loading="lazy" alt="Caixa vermelha de rosas com bombons e laço"></div><i class="fio"></i><div class="cx"><span class="nm">01</span><h3>Caixa de rosas e bombons</h3><p>Rosas alaranjadas, bombons dourados e laço vermelho numa caixa em coração, com urso de gravata.</p><a class="btn btn-am" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20caixa%20de%20rosas%20e%20bombons." target="_blank" rel="noopener">Pedir esta</a></div></article>
+   <article class="item" data-entra="foto"><div class="pic"><img src="img/redonda.jpg" width="1099" height="1200" loading="lazy" alt="Caixa redonda branca com flores vermelhas, urso e laço vermelho"></div><i class="fio"></i><div class="cx"><span class="nm">02</span><h3>Caixa redonda com flores</h3><p>Caixa branca com laço vermelho, flores vermelhas, urso e uma caixinha de bombons.</p><a class="btn btn-am" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20caixa%20redonda%20com%20flores." target="_blank" rel="noopener">Pedir esta</a></div></article>
+   <article class="item" data-entra="foto"><div class="pic"><img src="img/urso.jpg" width="1200" height="738" loading="lazy" alt="Urso branco de laço marrom em caixa com papel dourado"></div><i class="fio"></i><div class="cx"><span class="nm">03</span><h3>Urso com papel dourado</h3><p>Urso branco de laço marrom na caixa com papel dourado. Combina com o balão no alto.</p><a class="btn btn-am" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20urso%20com%20bal%C3%A3o." target="_blank" rel="noopener">Pedir este</a></div></article>
+   <article class="item" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" width="1200" height="870" loading="lazy" alt="Cesta em bandeja com biscoitos, pães e frutas, embalada em celofane com laço amarelo"></div><i class="fio"></i><div class="cx"><span class="nm">04</span><h3>Cesta de café</h3><p>Bandeja com biscoitos, pães e frutas, em celofane e laço amarelo.</p><a class="btn btn-am" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20cesta%20de%20caf%C3%A9." target="_blank" rel="noopener">Pedir esta</a></div></article>
+   <article class="item" data-entra="foto"><div class="pic"><img src="img/roxa.jpg" width="1114" height="1200" loading="lazy" alt="Caixa roxa em formato de envelope com café, chocolates e laço laranja"></div><i class="fio"></i><div class="cx"><span class="nm">05</span><h3>Caixa envelope roxa</h3><p>Caixa em formato de envelope com pacote de café, caixinha de doces e laço laranja.</p><a class="btn btn-am" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20caixa%20envelope%20roxa." target="_blank" rel="noopener">Pedir esta</a></div></article>
+   <article class="item" data-entra="foto"><div class="pic"><img src="img/amo.jpg" width="806" height="1200" loading="lazy" alt="Urso com coração, balão de coração vermelho e placa Amo você"></div><i class="fio"></i><div class="cx"><span class="nm">06</span><h3>Amo você</h3><p>Urso com coração, balão de coração vermelho com fita e placa preta escrita Amo você.</p><a class="btn btn-am" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20kit%20Amo%20voc%C3%AA." target="_blank" rel="noopener">Pedir este</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="mesa">
+ <div class="wrap"><div class="col">
+  <div class="tx">
+   <p class="rot">Na mesa da Cestou</p>
+   <h2>Cada cesta sai com cara de festa</h2>
+   <p data-palavras>Balão com nome, laço de cor, flor, urso e uma caixa que já chega bonita. A gente monta pensando em quem vai receber.</p>
+   <p>Na mesa tem de tudo um pouco: caixas em formato de envelope, balões de coração, mimos em potinho e a placa da Cestou ao fundo.</p>
+  </div>
+  <div class="fotos" data-entra="foto"><div class="pic"><img src="img/g-mesa.jpg" width="1200" height="632" loading="lazy" alt="Mesa verde com caixas, balões e cestas da Cestou"></div><div class="dois"><img src="img/g-placa.jpg" width="1200" height="690" loading="lazy" alt="Placa Cestou com cesta, balão, vinho e pão desenhados"><img src="img/g-balao.jpg" width="876" height="1200" loading="lazy" alt="Balão transparente com balões rosa dentro e bichinho de pelúcia"></div></div>
+ </div></div>
+</section>
+
+<section id="galeria">
+ <div class="wrap">
+  <div class="cab"><p class="rot az">De pertinho</p><h2 class="t">Os detalhes que fazem a cesta</h2></div>
+  <div class="gal">
+   <div data-entra="foto"><div class="pic"><img src="img/g-urso-laco.jpg" width="1200" height="1114" loading="lazy" alt="Urso de pelúcia com gravata listrada ao lado das rosas"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/g-flores.jpg" width="1200" height="909" loading="lazy" alt="Flores vermelhas com urso de pelúcia"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/g-laco.jpg" width="1200" height="949" loading="lazy" alt="Laço vermelho em caixa redonda branca"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/g-urso2.jpg" width="1200" height="1200" loading="lazy" alt="Urso branco com laço marrom"></div></div>
+   <div class="lg" data-entra="foto"><div class="pic"><img src="img/g-cx.jpg" width="1200" height="509" loading="lazy" alt="Cesta de café com bandeja de madeira e fita vermelha"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/g-fita.jpg" width="1200" height="987" loading="lazy" alt="Laço amarelo sobre celofane"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/rosa-laco.jpg" width="956" height="1200" loading="lazy" alt="Caixa branca com laço rosa, geleia e mimos"></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="dep">
+ <div class="wrap">
+  <div class="cab"><p class="rot">Quem já recebeu</p><h2 class="t">Quem deu 5 estrelas</h2></div>
+  <div class="deps">
+   <div class="dp" data-entra="sobe"><div class="st" aria-hidden="true">★★★★★</div><p>“Maravilhosa!!!! Desde o atendimento até a entrega do presente, tudo perfeito, feito com muito carinho”</p><b>Letícia</b><small>no Google</small></div>
+   <div class="dp"><div class="st" aria-hidden="true">★★★★★</div><p>“Encomendei um arranjo com orquídea, desde o início a Thariane foi super querida e atenciosa, amei a experiência”</p><b>Karine M.</b><small>no Google</small></div>
+   <div class="dp"><div class="st" aria-hidden="true">★★★★★</div><p>“Atendimento top, rapidez e agilidade na entrega, e muito capricho e carinho para montar a cesta, super indico... Serviço de primeira qualidade”</p><b>Jéssica B.</b><small>no Google</small></div>
+   <div class="dp"><div class="st" aria-hidden="true">★★★★★</div><p>“Maravilhoso atendimento. Produtos de qualidade!!! Nos amamos super recomendo.”</p><b>Lika D.</b><small>no Google</small></div>
+   <div class="dp"><div class="st" aria-hidden="true">★★★★★</div><p>“Os produtos são de alta qualidade, bem como o atendimento da Lívia. Vale a pena experimentar! Tudo muito caprichado e bem feito!”</p><b>Lucas P.</b><small>no Google</small></div>
+  </div>
+  <p class="nota">Nota 4,9 em 89 avaliações no Google.</p>
+ </div>
+</section>
+
+<section id="pedido">
+ <div class="wrap">
+  <div class="cab"><p class="rot az">Monte o pedido</p><h2 class="t">O que vai no presente?</h2><p>Marque o que você quer, escreva o detalhe e envie. A mensagem chega pronta no nosso WhatsApp.</p></div>
+  <form class="ped" data-pedido="5517997621837" data-oi="Oi, Cestou! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais as opções e os valores?">
+   <fieldset><legend>Que tipo de presente?</legend>
+    <label><input type="checkbox" value="uma caixa de rosas com bombons">Caixa de rosas e bombons</label>
+    <label><input type="checkbox" value="uma caixa redonda com flores">Caixa redonda com flores</label>
+    <label><input type="checkbox" value="um urso com balão">Urso com balão</label>
+    <label><input type="checkbox" value="uma cesta de café">Cesta de café</label>
+    <label><input type="checkbox" value="uma caixa envelope com café e doces">Caixa envelope com café e doces</label>
+    <label><input type="checkbox" value="um balão de coração">Balão de coração</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Para quando, para quem, cor do laço">
+   <p data-msg aria-live="polite">Oi, Cestou! Vim pelo site e quero fazer um pedido. Quais as opções e os valores?</p>
+   <a class="btn btn-wa" data-btn data-envia href="https://wa.me/5517997621837" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section id="duvidas">
+ <div class="wrap">
+  <div class="cab"><p class="rot az">Dúvidas</p><h2 class="t">Antes de pedir</h2></div>
+  <details><summary>Como faço o pedido?</summary><p>Escolha uma cesta na vitrine ou monte o pedido acima. O botão abre o WhatsApp da Cestou com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores dependem da cesta e do que vai nela. Pergunte no WhatsApp e a gente responde.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp se a entrega chega até o endereço que você precisa.</p></details>
+  <details><summary>Posso escolher o que vai na cesta?</summary><p>Converse com a gente no WhatsApp e conte para quem é o presente. Você pode escrever o detalhe no campo do pedido.</p></details>
+  <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 9h às 17h30. Sábado, das 9h às 13h. Domingo fechado.</p></details>
+  <details><summary>Dá para ir até a loja?</summary><p>Dá sim, no Centro de Catanduva, na R. Belém. O mapa está logo abaixo.</p></details>
+ </div>
+</section>
+
+<section id="local">
+ <div class="wrap">
+  <p class="rot">Horário e endereço</p>
+  <h2 class="t">Venha ou chame no zap</h2>
+  <div class="hor">
+   <div><span>Segunda a sexta</span><b>9h às 17h30</b></div>
+   <div><span>Sábado</span><b>9h às 13h</b></div>
+   <div class="fe"><span>Domingo</span><span>Fechado</span></div>
+  </div>
+  <div class="end">
+   <p><b>R. Belém, Centro</b></p><p>Catanduva, SP · CEP 15801-240</p><p>WhatsApp (17) 99762-1837</p>
+   <div class="bt"><a class="btn btn-am" data-btn href="https://wa.me/5517997621837" target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn btn-ln" data-btn href="https://www.instagram.com/cestou.catanduva/" target="_blank" rel="noopener">Ver o Instagram</a></div>
+  </div>
+ </div>
+</section>
+<footer><div class="wrap">Cestou Catanduva · Cestas de presente · @cestou.catanduva</div></footer>
+<div class="fixo" id="fixo"><a class="btn btn-wa" data-btn href="https://wa.me/5517997621837?text=Oi%2C%20Cestou!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',function(){document.getElementById('fixo').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
